@@ -20,8 +20,8 @@ I have been leading the Java User Group Hamburg for more than a decade, organizi
 
 ---
 
-- 🔭 I’m currently working on a Badminton statistics app using Java and JavaFX
-- 🌱 I’m currently learning Go and Vaadin
+- 🤖 Currently diving deep into **AI** and **Spec-Driven Development**
+- 🏗️ Focusing on how to integrate modern AI workflows into solid JVM backend engineering
 
 ---
 
